@@ -17,7 +17,7 @@ Description of the upcoming release here.
 ### Changed
 
 - [#809](https://github.com/FuelLabs/sway-applications/issues/809) Set Devrel team as codeowners
-- [#846](https://github.com/FuelLabs/sway-applications/pull/846) Removed the code owners file
+- [#846](https://github.com/FuelLabs/sway-applications/pull/846) Added a review policy file and removed the code owners file
 - Something changed here 2
 
 ### Fixed
